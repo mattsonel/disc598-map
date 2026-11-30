@@ -2856,15 +2856,6 @@ window.json_ada_in_6_cd_3=JSON.parse(await unpack("packed-json_ada_in_6_cd_3"));
                     <tr>\
                         <td colspan="2">' + (feature.properties['ADAUID'] !== null ? autolinker.link(String(feature.properties['ADAUID']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['DGUID'] !== null ? autolinker.link(String(feature.properties['DGUID']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['LANDAREA'] !== null ? autolinker.link(String(feature.properties['LANDAREA']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['PRUID'] !== null ? autolinker.link(String(feature.properties['PRUID']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
 			layer.on('popupopen', function(e) {
