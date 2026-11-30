@@ -2795,14 +2795,6 @@ window.json_ada_in_6_cd_3=JSON.parse(await unpack("packed-json_ada_in_6_cd_3"));
 				addClassToPopupIfMedia(content, e.popup);
 			});
 			layer.bindPopup(content, { maxHeight: 400 });
-            layer.on('click', function(e) {
-    var selectedADA = feature.properties['ADAUID'];
-
-    window.parent.postMessage({
-        type: 'ADA_SELECTED',
-        ada: selectedADA
-    }, '*');
-});
         }
         function style_lcd_000b21a_eshp_2_0(feature) {
             var context = {
@@ -2878,7 +2870,13 @@ window.json_ada_in_6_cd_3=JSON.parse(await unpack("packed-json_ada_in_6_cd_3"));
 			layer.on('popupopen', function(e) {
 				addClassToPopupIfMedia(content, e.popup);
 			});
-			layer.bindPopup(content, { maxHeight: 400 });
+            layer.bindPopup(content, { maxHeight: 400 });
+            layer.on('click', function (e) {
+              window.parent.postMessage({
+                type: 'ADA_SELECTED',
+                ada: feature.properties['ADAUID']
+              }, '*');
+            });
         }
 
         function style_ada_in_6_cd_3_0() {
